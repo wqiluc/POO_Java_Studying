@@ -23,45 +23,31 @@ package AV2;
 
 // ======================= SUA RESOLUÇÃO =======================
 
-
-
-public class PilhaCheiaException extends Exception 
+public class PilhaCheiaException extends Exception
 {
-    public PilhaCheiaException() 
+    public PilhaCheiaException()
     {
         super("Pilha cheia.");
     }
 
-    public PilhaCheiaException(String mensagem) 
+    public PilhaCheiaException(String mensagem)
     {
         super(mensagem);
     }
 }
 
-
-public class PilhaVaziaException extends Exception 
+public class PilhaVaziaException extends Exception
 {
-    public PilhaVaziaException() 
+    public PilhaVaziaException()
     {
         super("Pilha vazia.");
     }
 
-    public PilhaVaziaException(String mensagem) 
+    public PilhaVaziaException(String mensagem)
     {
         super(mensagem);
     }
 }
-
-
-
-
-
-
-
-
-
-
-
 
 /* ================================================================
  *  SOLUÇÃO DO PROFESSOR (copiada do PDF)

@@ -27,19 +27,21 @@ package AV2;
 
 
 
+public class Pilha
+{
+    private Object[] conteudo;
+    private int indice;
 
-
-
-
-
-
-
-
-
-
-
-
-
+    public Pilha(int tamanho)
+    {
+        if (tamanho <= 0)
+            {
+                throw new IllegalArgumentException("Tamanho da pilha inválido: " + tamanho);
+            }
+            conteudo = new Object[tamanho];
+            indice = 0;
+    }
+}
 
 
 

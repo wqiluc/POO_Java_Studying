@@ -23,11 +23,14 @@ package AV2;
 
 // ======================= SUA RESOLUÇÃO =======================
 
-public class Cliente 
+public class Cliente
 {
     private int codigo;
     private String nome;
     private String cpf;
+
+    public Cliente()
+    {}
 
     public Cliente(int codigo, String nome, String cpf)
     {
@@ -39,22 +42,28 @@ public class Cliente
     public void setCodigo(int codigo)
     {
         if (codigo <= 0)
-            throw new IllegalArgumentException("Código inválido: " + codigo);
-        this.codigo = codigo;
+            {
+                throw new IllegalArgumentException("Código inválido: " + codigo);
+            }
+            this.codigo = codigo;
     }
 
     public void setNome(String nome)
     {
         if ((nome == null) || (nome.equals("")))
-            throw new IllegalArgumentException("nome inválido: " + nome);
-        this.nome = nome;
+            {
+                throw new IllegalArgumentException("Nome inválido: " + nome);
+            }
+            this.nome = nome;
     }
 
     public void setCpf(String cpf)
     {
-        if ((cpf == null) || (cpf.equals("")))
-            throw new IllegalArgumentException("CPF inválido: " + cpf);
-        this.cpf = cpf;
+        if ((cpf == null) || (cpf.length() != 11))
+            {
+                throw new IllegalArgumentException("CPF inválido: " + cpf);
+            }
+            this.cpf = cpf;
     }
 
     public int getCodigo()
@@ -71,6 +80,7 @@ public class Cliente
     {
         return cpf;
     }
+
 }
 
 /* ================================================================
